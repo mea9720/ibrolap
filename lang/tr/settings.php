@@ -1,0 +1,26 @@
+<?php
+
+return [
+    'business_name' => 'İşletme Adı',
+    'whatsapp_number' => 'Uluslararası WhatsApp Numarası',
+    'contact_phone' => 'İletişim Telefonu',
+    'business_email' => 'E-posta Adresi',
+    'address' => 'Adres',
+    'facebook_url' => 'Facebook Bağlantısı',
+    'instagram_url' => 'Instagram Bağlantısı',
+    'youtube_url' => 'YouTube Bağlantısı',
+    'homepage_title' => 'Ana Sayfa Başlığı',
+    'homepage_title_tr' => 'Türkçe Ana Sayfa Başlığı (İsteğe Bağlı)',
+    'homepage_description' => 'Ana Sayfa Açıklaması',
+    'homepage_description_tr' => 'Türkçe Ana Sayfa Açıklaması (İsteğe Bağlı)',
+    'footer_content' => 'Alt Bilgi Metni',
+    'footer_content_tr' => 'Türkçe Alt Bilgi Metni (İsteğe Bağlı)',
+    'usd_to_try_rate' => 'Dolar / Türk Lirası Kuru (TRY)',
+    'usd_to_try_rate_hint' => 'İsteğe bağlı: Ziyaretçilere USD yanında tahmini TL fiyatını göstermek için 1 USD değerini girin (gizlemek için boş bırakın).',
+    'usd_to_try_safety_margin' => 'Ek Güvenlik Marjı (TL)',
+    'usd_to_try_safety_margin_hint' => 'Döviz bürosu farkını veya piyasa dalgalanmalarını karşılamak için canlı kura otomatik eklenen tutar (ör. +0.50 TL).',
+    'primary_color' => 'Ana Renk',
+    'accent_color' => 'Vurgu Rengi',
+    'logo' => 'Site Logosu',
+    'favicon' => 'Site İkonu',
+];
